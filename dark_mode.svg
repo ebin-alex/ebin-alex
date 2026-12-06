@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,Menlo,monospace" width="880" height="470" font-size="16">
+<rect width="880" height="470" fill="#0d1117" rx="15"/>
+<text x="40" y="40" fill="#58a6ff" font-weight="bold">[user]</text>
+<text x="40" y="60"><tspan fill="#8b949e">name</tspan></text><text x="185" y="60" fill="#8b949e">=</text><text x="201" y="60" fill="#c9d1d9">Ebin Alex</text>
+<text x="40" y="80"><tspan fill="#8b949e">role</tspan></text><text x="185" y="80" fill="#8b949e">=</text><text x="201" y="80" fill="#c9d1d9">L1 Server Administrator @ HashRoot</text>
+<text x="40" y="100"><tspan fill="#8b949e">fleet</tspan></text><text x="185" y="100" fill="#8b949e">=</text><text x="201" y="100" fill="#c9d1d9">2000+ Linux servers · datacenters on 4 continents</text>
+<text x="40" y="120"><tspan fill="#8b949e">focus</tspan></text><text x="185" y="120" fill="#8b949e">=</text><text x="201" y="120" fill="#c9d1d9">datacenter ops · automation · security response</text>
+<text x="40" y="140"><tspan fill="#8b949e">uptime</tspan></text><text x="185" y="140" fill="#8b949e">=</text><text x="201" y="140" fill="#c9d1d9">1461 days and counting</text>
+<text x="40" y="170" fill="#58a6ff" font-weight="bold">[projects]</text>
+<text x="40" y="190"><tspan fill="#8b949e">jobhunt</tspan></text><text x="185" y="190" fill="#8b949e">=</text><text x="201" y="190" fill="#c9d1d9">scores job posts 0-100 and emails HR politely</text>
+<text x="40" y="210"><tspan fill="#8b949e">blackhole-ml</tspan></text><text x="185" y="210" fill="#8b949e">=</text><text x="201" y="210" fill="#c9d1d9">few-shot IoT intrusion detection · IEEE published · 97.35%</text>
+<text x="40" y="230"><tspan fill="#8b949e">bpihole</tspan></text><text x="185" y="230" fill="#8b949e">=</text><text x="201" y="230" fill="#c9d1d9">whole-home ad blocking on a Raspberry Pi</text>
+<text x="40" y="260" fill="#58a6ff" font-weight="bold">[credentials]</text>
+<text x="40" y="280"><tspan fill="#8b949e">certs</tspan></text><text x="185" y="280" fill="#8b949e">=</text><text x="201" y="280" fill="#c9d1d9">AZ-900 · SC-900 · RHEL · Google Cybersecurity</text>
+<text x="40" y="300"><tspan fill="#8b949e">paper</tspan></text><text x="185" y="300" fill="#8b949e">=</text><text x="201" y="300" fill="#c9d1d9">IEEE ICSSAS 2025</text>
+<text x="40" y="320"><tspan fill="#8b949e">award</tspan></text><text x="185" y="320" fill="#8b949e">=</text><text x="201" y="320" fill="#c9d1d9">Intel Summer Grand Challenge</text>
+<text x="40" y="350" fill="#58a6ff" font-weight="bold">[contact]</text>
+<text x="40" y="370"><tspan fill="#8b949e">mail</tspan></text><text x="185" y="370" fill="#8b949e">=</text><text x="201" y="370" fill="#c9d1d9">ebin.dev.mail@gmail.com</text>
+<text x="40" y="390"><tspan fill="#8b949e">web</tspan></text><text x="185" y="390" fill="#8b949e">=</text><text x="201" y="390" fill="#c9d1d9">ebinalex.tech</text>
+<text x="40" y="410"><tspan fill="#8b949e">linkedin</tspan></text><text x="185" y="410" fill="#8b949e">=</text><text x="201" y="410" fill="#c9d1d9">in/ebinale</text>
+<text x="40" y="440" fill="#8b949e">    # tip: uptime is a lifestyle, not a metric</text>
+</svg>
