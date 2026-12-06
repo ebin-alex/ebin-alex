@@ -22,7 +22,6 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=39d353&color_dots=#0d1117,#0e4429,#006d32,#26a641,#39d353
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
