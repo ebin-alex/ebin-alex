@@ -50,12 +50,10 @@ up 1461 days — and counting. somebody has to hold the pager.
 </div>
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ebin-alex&theme=github&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" alt="Trophies" />
-</div>
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/ebin-alex/ebin-alex/output/stats.svg" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/ebin-alex/ebin-alex/output/languages.svg" alt="Top languages" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ebin-alex&theme=github_dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
 <img height="160" src="https://streak-stats.demolab.com?user=ebin-alex&theme=github_dark&hide_border=true&locale=en" alt="Streak" />
 
 </div>

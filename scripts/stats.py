@@ -25,7 +25,7 @@ followers = user["followers"]
 repo_count = len(own)
 
 langs = {}
-IGNORE = {"GooglePhotosUnlimitedStation", "ebin-alex"}  # config dumps / profile, not code
+IGNORE = {"GooglePhotosUnlimitedStation", "ebin-alex", "The-Elites-IGC"}  # config dumps / profile, not code
 for r in own:
     if r["name"] in IGNORE:
         continue
